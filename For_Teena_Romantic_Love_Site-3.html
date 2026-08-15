@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love Faustina ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Georgia,serif;
+  background:radial-gradient(circle at top,#5b183d 0,#210d24 45%,#090611 100%);
+  color:#fff5f8;overflow-x:hidden
+}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:0}
+.hero,.section{position:relative;z-index:1}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.glow{position:absolute;width:280px;height:280px;border-radius:50%;background:#ff4f9a;filter:blur(100px);opacity:.22}
+.card{
+  max-width:850px;padding:55px 30px;border:1px solid rgba(255,255,255,.18);
+  border-radius:30px;background:rgba(255,255,255,.07);backdrop-filter:blur(15px);
+  box-shadow:0 25px 80px rgba(0,0,0,.35)
+}
+.kicker{letter-spacing:5px;text-transform:uppercase;font:14px Arial,sans-serif;color:#ffb6d2}
+h1{font-size:clamp(55px,12vw,120px);line-height:.9;margin:18px 0;background:linear-gradient(90deg,#fff,#ff9ec5,#fff);-webkit-background-clip:text;color:transparent}
+.subtitle{font:18px Arial,sans-serif;opacity:.85;line-height:1.7;max-width:650px;margin:auto}
+.heart{font-size:52px;animation:pulse 1.4s infinite;display:inline-block;margin:18px}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.btn{
+ display:inline-block;margin-top:30px;padding:14px 25px;border-radius:999px;
+ background:linear-gradient(90deg,#ff4f9a,#ff7ab5);color:white;text-decoration:none;
+ font:bold 14px Arial,sans-serif;box-shadow:0 8px 30px rgba(255,79,154,.3)
+}
+.section{padding:90px 22px;max-width:1000px;margin:auto;text-align:center}
+.section h2{font-size:42px;margin-bottom:18px}
+.section>p{font:17px Arial,sans-serif;line-height:1.8;opacity:.82}
+.lovegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:35px}
+.lovebox{
+ padding:28px;border-radius:22px;background:rgba(255,255,255,.07);
+ border:1px solid rgba(255,255,255,.12);transition:.3s
+}
+.lovebox:hover{transform:translateY(-7px);background:rgba(255,255,255,.11)}
+.lovebox .icon{font-size:35px;margin-bottom:12px}
+.lovebox h3{margin-bottom:10px;font-size:21px}
+.lovebox p{font:14px Arial,sans-serif;line-height:1.7;opacity:.8}
+.letter{
+ margin-top:35px;padding:38px;text-align:left;border-radius:24px;
+ background:rgba(255,248,252,.08);border:1px solid rgba(255,255,255,.14);
+ font-size:19px;line-height:1.9
+}
+.signature{text-align:right;margin-top:25px;color:#ffafd0}
+footer{position:relative;z-index:1;text-align:center;padding:60px 20px 90px;font:14px Arial,sans-serif;opacity:.65}
+#surprise{display:none;margin-top:25px;font-size:22px;line-height:1.7}
+.floating{position:fixed;bottom:-20px;font-size:20px;animation:float 8s linear forwards;z-index:2;pointer-events:none}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<section class="hero">
+  <div class="glow"></div>
+  <div class="card">
+    <div class="kicker">A little corner of the internet</div>
+    <div class="heart">❤️</div>
+    <h1>My Love Faustina</h1>
+    <p class="subtitle">
+      If I had to describe how beautiful you are, I'd run out of words.
+      So I made you a little world instead.
+    </p>
+    <a class="btn" href="#letter">Open My Heart ↓</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why you are special</h2>
+  <p>Not because you're perfect. Because you're <i>you</i> — the person who makes ordinary moments feel like memories.</p>
+  <div class="lovegrid">
+    <div class="lovebox"><div class="icon">✨</div><h3>Your Smile</h3><p>One smile from you can make a bad day feel a little less heavy.</p></div>
+    <div class="lovebox"><div class="icon">🌙</div><h3>Your Presence</h3><p>Even when you're far away, somehow you still feel close to my heart.</p></div>
+    <div class="lovebox"><div class="icon">🪽</div><h3>My Angel</h3><p>You're more beautiful than anything I could ever find the right words to describe.</p></div>
+    <div class="lovebox"><div class="icon">💗</div><h3>My Favorite Person</h3><p>Out of all the people in this huge world, I'm happiest that I found you.</p></div>
+  </div>
+</section>
+
+<section class="section" id="letter">
+  <h2>A letter for you</h2>
+  <div class="letter">
+    My Teena,<br><br>
+    I don't think I fell in love with just one thing about you.
+    I fell for the little things, the way you make me smile, the way I care about your happiness,
+    and the way my heart somehow feels at home with you.<br><br>
+    Sometimes I wish I could put everything I feel into words, but honestly,
+    you're more beautiful than anything I could describe.
+    So whenever words aren't enough, remember this:
+    <b>you are loved, you are precious, and you will always have a special place in my heart.</b><br><br>
+    And if I could choose again, in every universe, I'd still choose you. ❤️
+    <div class="signature">— Always yours</div>
+  </div>
+  <button class="btn" onclick="surprise()">One more thing 💌</button>
+  <div id="surprise">
+    I love you, Faustina. More than yesterday, less than tomorrow. ❤️<br>
+    <small>Now smile for me. That's an order. 😌💕</small>
+  </div>
+</section>
+
+<footer>
+  Made with way too much love, just for my love Faustina ❤️<br><br>
+  <span id="counter"></span>
+</footer>
+
+<script>
+const canvas=document.getElementById("stars"),ctx=canvas.getContext("2d");
+let w,h,stars=[];
+function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;
+ stars=Array.from({length:110},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.6+.2,s:Math.random()*.35+.08}))}
+resize();addEventListener("resize",resize);
+function draw(){ctx.clearRect(0,0,w,h);ctx.fillStyle="rgba(255,220,235,.8)";
+ stars.forEach(s=>{ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill();s.y-=s.s;if(s.y<0)s.y=h});
+ requestAnimationFrame(draw)} draw();
+
+function surprise(){
+ document.getElementById("surprise").style.display="block";
+ for(let i=0;i<24;i++){
+  const e=document.createElement("div");e.className="floating";e.textContent=["❤️","💗","💕","✨","🌸"][Math.floor(Math.random()*5)];
+  e.style.left=Math.random()*100+"vw";e.style.animationDuration=(5+Math.random()*5)+"s";
+  document.body.appendChild(e);setTimeout(()=>e.remove(),10000);
+ }
+}
+document.getElementById("counter").textContent="A tiny website for a very big love.";
+</script>
+</body>
+</html>
